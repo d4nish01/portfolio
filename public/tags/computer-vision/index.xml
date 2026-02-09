@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Computer Vision on Md Danish | Quantitative Research Consultant</title>
+    <link>//localhost:1313/tags/computer-vision/</link>
+    <description>Recent content in Computer Vision on Md Danish | Quantitative Research Consultant</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <lastBuildDate>Sat, 01 Jun 2024 00:00:00 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/tags/computer-vision/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Data Augmentation for Breast Cancer Imaging using WGANs</title>
+      <link>//localhost:1313/research/wgan-breast-cancer/</link>
+      <pubDate>Sat, 01 Jun 2024 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/research/wgan-breast-cancer/</guid>
+      <description>🔬 Research Overview Developed a Wasserstein GAN (WGAN) framework with label smoothing to synthetically expand breast cancer imaging datasets by over 3×, enhancing diagnostic model robustness and accuracy across multiple medical imaging tasks.&#xA;🔧 Methodology Framework: Wasserstein GAN (WGAN) with Gradient Penalty. Technique: Implemented Label Smoothing to stabilize training and improve image quality. Impact: Addressed class imbalance and data scarcity in medical imaging datasets. 📊 Results Dataset Expansion: Successfully increased the dataset size by 300%.</description>
+    </item>
+  </channel>
+</rss>

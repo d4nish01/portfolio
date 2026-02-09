@@ -1,0 +1,13 @@
+[build.environment]
+DART_SASS_VERSION = "1.97.3"
+GO_VERSION = "1.25.6"
+HUGO_VERSION = "0.123.7"
+NODE_VERSION = "24.13.0"
+TZ = "Europe/Oslo"
+
+[build]
+publish = "public"
+command = """\
+  git config core.quotepath false && \
+  hugo --gc --minify --baseURL "${URL}"
+  """

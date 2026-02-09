@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tags on Md Danish | Quantitative Research Consultant</title>
+    <link>//localhost:1313/tags/</link>
+    <description>Recent content in Tags on Md Danish | Quantitative Research Consultant</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <lastBuildDate>Sun, 08 Feb 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Data Augmentation</title>
+      <link>//localhost:1313/tags/data-augmentation/</link>
+      <pubDate>Sun, 08 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/data-augmentation/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>GANs</title>
+      <link>//localhost:1313/tags/gans/</link>
+      <pubDate>Sun, 08 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/gans/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Medical AI</title>
+      <link>//localhost:1313/tags/medical-ai/</link>
+      <pubDate>Sun, 08 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/medical-ai/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ongoing</title>
+      <link>//localhost:1313/tags/ongoing/</link>
+      <pubDate>Sun, 08 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/ongoing/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Research</title>
+      <link>//localhost:1313/tags/research/</link>
+      <pubDate>Sun, 08 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/research/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Deep Learning</title>
+      <link>//localhost:1313/tags/deep-learning/</link>
+      <pubDate>Tue, 13 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/deep-learning/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Interpretability</title>
+      <link>//localhost:1313/tags/interpretability/</link>
+      <pubDate>Tue, 13 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/interpretability/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Alpha Signals</title>
+      <link>//localhost:1313/tags/alpha-signals/</link>
+      <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/alpha-signals/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Machine Learning</title>
+      <link>//localhost:1313/tags/machine-learning/</link>
+      <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/machine-learning/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Quantitative Finance</title>
+      <link>//localhost:1313/tags/quantitative-finance/</link>
+      <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/quantitative-finance/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Alpaca</title>
+      <link>//localhost:1313/tags/alpaca/</link>
+      <pubDate>Mon, 01 Jul 2024 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/alpaca/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>DPO</title>
+      <link>//localhost:1313/tags/dpo/</link>
+      <pubDate>Mon, 01 Jul 2024 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/dpo/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>FineWeb</title>
+      <link>//localhost:1313/tags/fineweb/</link>
+      <pubDate>Mon, 01 Jul 2024 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/fineweb/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>PyTorch</title>
+      <link>//localhost:1313/tags/pytorch/</link>
+      <pubDate>Mon, 01 Jul 2024 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/pytorch/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>SFT</title>
+      <link>//localhost:1313/tags/sft/</link>
+      <pubDate>Mon, 01 Jul 2024 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/sft/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Flash Attention</title>
+      <link>//localhost:1313/tags/flash-attention/</link>
+      <pubDate>Wed, 01 May 2024 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/flash-attention/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Gradio</title>
+      <link>//localhost:1313/tags/gradio/</link>
+      <pubDate>Wed, 01 May 2024 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/gradio/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MoE</title>
+      <link>//localhost:1313/tags/moe/</link>
+      <pubDate>Wed, 01 May 2024 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/moe/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>RoPE</title>
+      <link>//localhost:1313/tags/rope/</link>
+      <pubDate>Wed, 01 May 2024 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/rope/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Education</title>
+      <link>//localhost:1313/tags/education/</link>
+      <pubDate>Tue, 01 Nov 2022 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/education/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MBA</title>
+      <link>//localhost:1313/tags/mba/</link>
+      <pubDate>Tue, 01 Nov 2022 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tags/mba/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

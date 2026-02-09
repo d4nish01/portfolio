@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Md Danish | Quantitative Research Consultant</title>
+    <link>//localhost:1313/</link>
+    <description>Recent content on Md Danish | Quantitative Research Consultant</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <lastBuildDate>Sun, 08 Feb 2026 00:00:00 +0000</lastBuildDate><atom:link href="//localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>WorldQuant BRAIN</title>
+      <link>//localhost:1313/experience/worldquant-brain/</link>
+      <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/experience/worldquant-brain/</guid>
+      <description>📊 Overview Role: Quantitative Research Consultant
+Duration: June 2025 – Present
+Location: Remote
+🚀 Key Contributions Alpha Signal Generation: Engineered and deployed Machine Learning–based Algorithms within WorldQuant’s proprietary modeling environment to enhance alpha signal generation. Strategy Development: Developed and tested alpha signals using WorldQuant’s proprietary research platform and model-building language. </description>
+    </item>
+    
+    <item>
+      <title>LeanLM</title>
+      <link>//localhost:1313/portfolio/leanlm/</link>
+      <pubDate>Wed, 01 May 2024 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/portfolio/leanlm/</guid>
+      <description>🧠 Project Overview LeanLM is a 124M-parameter Mixture of Experts (MoE) transformer built from scratch using PyTorch for efficient text generation.
+🛠️ Key Features Architecture: Implemented Flash Attention, SwiGLU activation, and Rotary Position Embeddings (RoPE) to enhance model speed and accuracy. Training: Trained on TinyStories dataset with multi-GPU support. Deployment: Deployed inference via a Gradio web interface. 🔗 Repository View on GitHub</description>
+    </item>
+    
+    <item>
+      <title>SmolLlama</title>
+      <link>//localhost:1313/portfolio/smolllama/</link>
+      <pubDate>Mon, 01 Jul 2024 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/portfolio/smolllama/</guid>
+      <description>🦙 Project Overview SmolLlama is a 130M-parameter Llama-based instruct model developed and trained from scratch using PyTorch for text generation and reasoning.
+🚀 Training Pipeline Executed a three-stage training pipeline:
+Pretraining: FineWeb (15M texts). Instruction Tuning: Alpaca. Reward Alignment: Ultrafeedback DPO. 💻 Tech Stack Framework: PyTorch, Transformers. Optimization: Implemented distributed training with torchrun on dual H100 GPUs. Result: Achieved stable convergence with 1.1B parameters processed efficiently. 🔗 Repository View on GitHub</description>
+    </item>
+    
+    <item>
+      <title>IIITM Gwalior</title>
+      <link>//localhost:1313/experience/iiitm-gwalior/</link>
+      <pubDate>Tue, 01 Nov 2022 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/experience/iiitm-gwalior/</guid>
+      <description>🎓 Education Details Degree: Integrated Bachelors in Information Technology &amp;amp; MBA
+Duration: Nov 2022 – May 2027
+CGPA: 7.00
+📚 Coursework &amp;amp; Activities Core Subjects: Data Structures &amp;amp; Algorithms, Machine Learning, Deep Learning, NLP, Operating Systems, DBMS, Computer Networks. Achievements: Solved 600+ coding questions across LeetCode, Codeforces, CodeChef, and GFG. Global Rank 4877 in Codeforces Round 978 (Div. 2). Global Rank 4621 in Codeforces Round 978 (Div. 3). Global Rank 448 in Codechef Starters 174 Division 4.</description>
+    </item>
+    
+    <item>
+      <title>Data Augmentation for Breast Cancer Imaging using GANs</title>
+      <link>//localhost:1313/posts/breast-cancer-gan/</link>
+      <pubDate>Sun, 08 Feb 2026 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/posts/breast-cancer-gan/</guid>
+      <description>Status: Ongoing Research
+📄 Abstract The limited availability of annotated medical imaging data remains a critical barrier in developing robust deep learning models, particularly in breast Ultrasound (US). This study presents a novel conditional Generative Adversarial Network (GAN) framework tailored for synthesizing high-quality breast US images in data-constrained environments.
+🔬 Methodology Our method is evaluated on 100 US images (one of the smallest publicly available breast US datasets) from the Open Access Series of Breast US Dataset (OASBUD), simulating real-world clinical scarcity.</description>
+    </item>
+    
+    <item>
+      <title>Interpretable Deep Learning for GI Endoscopic Images</title>
+      <link>//localhost:1313/posts/gi-endoscopy/</link>
+      <pubDate>Tue, 13 Jan 2026 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/posts/gi-endoscopy/</guid>
+      <description>📄 Abstract Gastrointestinal (GI) endoscopy serves as a vital tool for assessing the GI tract and diagnosing related disorders. Recent progress in deep learning has shown significant improvements in identifying anomalies using sophisticated models and data augmentation strategies.
+This study introduces an enhanced approach to improve classification accuracy using 8,000 labeled endoscopic images from the Kvasir dataset, categorized into eight distinct classes. Leveraging EfficientNetB3 as the backbone, our proposed architecture eliminates the reliance on data augmentation while maintaining moderate model complexity.</description>
+    </item>
+    
+    <item>
+      <title>About Me</title>
+      <link>//localhost:1313/about/</link>
+      <pubDate>Sat, 01 Jun 2024 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/about/</guid>
+      <description>Hey there! 👋 I&amp;rsquo;m Md Danish, a passionate Quantitative Research Consultant and Machine Learning Engineer currently pursuing an Integrated Bachelors in Information Technology &amp;amp; MBA at Indian Institute of Information Technology, Gwalior.
+What I Do 🚀 I specialize in building high-performance ML models and algorithmic trading strategies. My expertise spans across:
+Large Language Models - Training 100M+ parameter models from scratch (LLama, MoE) Deep Learning Optimization - Flash Attention, RoPE, SwiGLU, DPO Quantitative Finance - Alpha signal generation and algorithmic trading Competitive Programming - solved 600+ problems across LeetCode, Codeforces, and CodeChef Experience 💼 I&amp;rsquo;ve had the privilege of working with leading firms:</description>
+    </item>
+    
+    <item>
+      <title>Social Media</title>
+      <link>//localhost:1313/social/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/social/</guid>
+      <description>Connect with Me Feel free to reach out for collaborations, opportunities, or just to say hi!
+Phone: +91-7366068004 Email: mddanish152004@gmail.com LinkedIn: Md Danish GitHub: d4nish01 LeetCode: d4nish_01 Profiles </description>
+    </item>
+    
+  </channel>
+</rss>

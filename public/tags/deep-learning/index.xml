@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Deep Learning on Md Danish | Quantitative Research Consultant</title>
+    <link>//localhost:1313/tags/deep-learning/</link>
+    <description>Recent content in Deep Learning on Md Danish | Quantitative Research Consultant</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <lastBuildDate>Tue, 13 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/tags/deep-learning/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>IIITM Gwalior</title>
+      <link>//localhost:1313/experience/iiitm-gwalior/</link>
+      <pubDate>Tue, 01 Nov 2022 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/experience/iiitm-gwalior/</guid>
+      <description>🎓 Education Details Degree: Integrated Bachelors in Information Technology &amp;amp; MBA&#xA;Duration: Nov 2022 – May 2027&#xA;CGPA: 7.00&#xA;📚 Coursework &amp;amp; Activities Core Subjects: Data Structures &amp;amp; Algorithms, Machine Learning, Deep Learning, NLP, Operating Systems, DBMS, Computer Networks. Achievements: Solved 600+ coding questions across LeetCode, Codeforces, CodeChef, and GFG. Global Rank 4877 in Codeforces Round 978 (Div. 2). Global Rank 4621 in Codeforces Round 978 (Div. 3). Global Rank 448 in Codechef Starters 174 Division 4.</description>
+    </item>
+    <item>
+      <title>Interpretable Deep Learning for GI Endoscopic Images</title>
+      <link>//localhost:1313/posts/gi-endoscopy/</link>
+      <pubDate>Tue, 13 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/posts/gi-endoscopy/</guid>
+      <description>📄 Abstract Gastrointestinal (GI) endoscopy serves as a vital tool for assessing the GI tract and diagnosing related disorders. Recent progress in deep learning has shown significant improvements in identifying anomalies using sophisticated models and data augmentation strategies.&#xA;This study introduces an enhanced approach to improve classification accuracy using 8,000 labeled endoscopic images from the Kvasir dataset, categorized into eight distinct classes. Leveraging EfficientNetB3 as the backbone, our proposed architecture eliminates the reliance on data augmentation while maintaining moderate model complexity.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Alpha Signals on Md Danish | Quantitative Research Consultant</title>
+    <link>//localhost:1313/tags/alpha-signals/</link>
+    <description>Recent content in Alpha Signals on Md Danish | Quantitative Research Consultant</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <lastBuildDate>Sun, 01 Jun 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/tags/alpha-signals/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>WorldQuant BRAIN</title>
+      <link>//localhost:1313/experience/worldquant-brain/</link>
+      <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/experience/worldquant-brain/</guid>
+      <description>📊 Overview Role: Quantitative Research Consultant&#xA;Duration: June 2025 – Present&#xA;Location: Remote&#xA;🚀 Key Contributions Alpha Signal Generation: Engineered and deployed Machine Learning–based Algorithms within WorldQuant’s proprietary modeling environment to enhance alpha signal generation. Strategy Development: Developed and tested alpha signals using WorldQuant’s proprietary research platform and model-building language. </description>
+    </item>
+  </channel>
+</rss>

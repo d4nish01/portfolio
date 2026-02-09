@@ -1,0 +1,138 @@
+baseURL = "/"
+defaultContentLanguage = "en"
+theme = "nomad-tech"
+
+
+[pagination]
+  pagerSize = 6
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[languages]
+  [languages.en]
+    languageCode = "en-US"
+    title = "Md Danish | Quantitative Research Consultant"
+    weight = 1
+
+[menu]
+  [[menu.main]]
+    identifier = "projects"
+    name = "Projects"
+    url = "/portfolio/"
+    weight = 1
+
+  [[menu.main]]
+    identifier = "experience"
+    name = "Experience"
+    url = "/experience/"
+    weight = 2
+
+  [[menu.main]]
+    identifier = "resume"
+    name = "Resume"
+    url = "/resume.pdf"
+    weight = 3
+
+[params]
+  author = "Md Danish"
+  logo = "MD"
+  subtitle = "Quantitative Research Consultant • competitive programmer"
+  description = "Building intelligent systems that solve real-world problems. Specializing in Deep Learning, NLP, Computer Vision, and Algorithmic Trading."
+
+  # Social Media Links
+  [[params.social]]
+    name = "GitHub"
+    class = "github"
+    icon = "🐙"
+    description = "Open Source & Projects"
+    url = "https://github.com/d4nish01"
+    button_text = "See Code"
+
+  [[params.social]]
+    name = "LinkedIn"
+    class = "linkedin"
+    icon = "💼"
+    description = "Professional Network"
+    url = "https://www.linkedin.com/in/md-danish-095868258?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+    button_text = "Connect"
+
+  [[params.social]]
+    name = "Email"
+    class = "email"
+    icon = "📧"
+    description = "Contact Me"
+    url = "mailto:mddanish152004@gmail.com"
+    button_text = "Send Email"
+
+  [[params.social]]
+    name = "LeetCode"
+    class = "leetcode"
+    icon = "💻"
+    description = "Coding Profile"
+    url = "https://leetcode.com/u/d4nish_01/"
+    button_text = "View Profile"
+
+  [[params.social]]
+    name = "Phone"
+    class = "phone"
+    icon = "📞"
+    description = "Call Me"
+    url = "tel:+917366068004"
+    button_text = "+91-7366068004"
+
+  # Portfolio Items
+  [[params.portfolio]]
+    title = "LeanLM"
+    type = "LLM Architecture"
+    icon = "🧠"
+    description = "124M-parameter MoE transformer trained from scratch. Integrated Flash Attention & RoPE."
+    tags = ["PyTorch", "Transformers", "MoE"]
+    project_url = "https://github.com/d4nish01/LeanLM"
+
+  [[params.portfolio]]
+    title = "SmolLlama"
+    type = "LLM Training"
+    icon = "🦙"
+    description = "130M-parameter Llama-based instruct model trained on FineWeb, Alpaca, and Ultrafeedback."
+    tags = ["PyTorch", "DPO", "SFT"]
+    project_url = "https://github.com/d4nish01/smalllama"
+
+  # Experience Timeline
+  [[params.experience]]
+    city = "Remote"
+    country = "WorldQuant BRAIN"
+    flag = "📊"
+    period = "June 2025 - Present"
+    description = "Quantitative Research Consultant. Engineered ML algorithms for alpha signal generation."
+    highlights = ["ML Algorithms", "Alpha Signals", "Quant Research"]
+
+  [[params.experience]]
+    city = "Gwalior"
+    country = "IIITM"
+    flag = "🎓"
+    period = "Nov 2022 - May 2027"
+    description = "Integrated Bachelors in Information Technology & MBA. CGPA - 7.00."
+    highlights = ["AlgoUniversity", "Codeforces", "CodeChef"]
+
+  # Contact Information
+  [[params.contact]]
+    icon = "📧"
+    name = "email"
+    value = "mddanish152004@gmail.com"
+  
+  [[params.contact]]
+    icon = "🐙"
+    name = "github"
+    value = "d4nish01"
+  
+  [[params.contact]]
+    icon = "💼"
+    name = "linkedin"
+    value = "md-danish-095868258"
+
+  [[params.contact]]
+    icon = "📞"
+    name = "phone"
+    value = "+91-7366068004"

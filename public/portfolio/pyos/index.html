@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
+
+<title>PyOS — Command-Line Operating System | Kushagra Parashar | ML Engineer</title>
+<meta name="description" content="A modular command-line OS simulator with secure authentication and extensible commands">
+
+
+<meta property="og:title" content="PyOS — Command-Line Operating System | Kushagra Parashar | ML Engineer">
+<meta property="og:description" content="A modular command-line OS simulator with secure authentication and extensible commands">
+<meta property="og:type" content="article">
+<meta property="og:url" content="//localhost:1313/portfolio/pyos/">
+<meta property="og:site_name" content="Kushagra Parashar | ML Engineer">
+
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="PyOS — Command-Line Operating System | Kushagra Parashar | ML Engineer">
+<meta name="twitter:description" content="A modular command-line OS simulator with secure authentication and extensible commands">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "PyOS — Command-Line Operating System | Kushagra Parashar | ML Engineer",
+  "url": "\/\/localhost:1313\/portfolio\/pyos\/",
+  
+}
+</script>
+    
+
+<link rel="stylesheet" href="/scss/main.min.96cedc30ed4db9a8b93a48673c7ee43427744b14562505cf98a8d848765caf98.css" integrity="sha256-ls7cMO1Nuai5OkhnPH7kNCd0SxRWJQXPmKjYSHZcr5g=">
+
+
+
+<script src="/js/main.min.361f74b12928f77ba7eefa11a25ed5538127d3a249ede70ce9954868df95f526.js" integrity="sha256-Nh90sSko93un7voRol7VU4En06JJ7ecM6ZVIaN&#43;V9SY=" defer></script>
+    
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    <nav role="navigation" aria-label="Main navigation">
+    <div class="container">
+        <div class="nav-container">
+            <a href="//localhost:1313/" class="logo" aria-label="Kushagra Parashar | ML Engineer - Home">KP</a>
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="//localhost:1313/" aria-current="false">Home</a></li>
+                <li><a href="//localhost:1313/social/" aria-current="false">Social Media</a></li>
+                <li><a href="//localhost:1313/posts/" aria-current="false">Research</a></li>
+                <li><a href="//localhost:1313/portfolio/" aria-current="false">Projects</a></li>
+                <li><a href="//localhost:1313/about/" aria-current="false">About</a></li>
+                <li><a href="//localhost:1313/experience/" aria-current="false">Experience</a></li>
+            </ul>
+            <div class="lang-switcher" role="group" aria-label="Language selection">
+                
+                <a href="//localhost:1313/en/"
+                    class="lang-link active"
+                    aria-label="Switch to " aria-current="true"
+                    >EN</a>
+                
+            </div>
+            <button class="mobile-menu-btn" aria-expanded="false" aria-controls="nav-menu"
+                aria-label="Toggle navigation menu">☰</button>
+        </div>
+    </div>
+</nav>
+    <main id="main" role="main">
+        
+<div style="margin-top: 5rem; padding: 2rem;">
+    <div style="max-width: 1200px; margin: 0 auto;">
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <h1 style="color: #00d4ff; font-size: 3rem; margin-bottom: 1rem;">PyOS — Command-Line Operating System</h1>
+            <p style="font-size: 1.2rem; opacity: 0.9;"><h2 id="overview">Overview</h2>
+<p>PyOS is a fully-featured command-line operating system simulator built in Python. It provides a realistic shell experience with user authentication, colorful interface, and an extensible command system.</p>
+<h2 id="-tech-stack">🔧 Tech Stack</h2>
+<ul>
+<li><strong>Python</strong> - Core language</li>
+<li><strong>Argparse</strong> - Argument parsing</li>
+<li><strong>Custom Authentication</strong> - Secure user management</li>
+</ul>
+<h2 id="-key-features">✨ Key Features</h2>
+<h3 id="secure-authentication">Secure Authentication</h3>
+<ul>
+<li><strong>User registration and login</strong> system</li>
+<li><strong>Password hashing</strong> for security</li>
+<li><strong>Session management</strong></li>
+</ul>
+<h3 id="rich-shell-experience">Rich Shell Experience</h3>
+<ul>
+<li><strong>Color-coded interface</strong> for better readability</li>
+<li><strong>Command history</strong> and navigation</li>
+<li><strong>Tab completion</strong> support</li>
+</ul>
+<h3 id="extensible-architecture">Extensible Architecture</h3>
+<ul>
+<li><strong>Modular command system</strong> - easily add new commands</li>
+<li><strong>Plugin architecture</strong> for extensions</li>
+<li><strong>Minimal dependencies</strong> for portability</li>
+</ul>
+<h2 id="-available-commands">🖥️ Available Commands</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ help          <span style="color:#75715e"># Show available commands</span>
+</span></span><span style="display:flex;"><span>$ ls            <span style="color:#75715e"># List directory contents</span>
+</span></span><span style="display:flex;"><span>$ cd            <span style="color:#75715e"># Change directory</span>
+</span></span><span style="display:flex;"><span>$ cat           <span style="color:#75715e"># Display file contents</span>
+</span></span><span style="display:flex;"><span>$ mkdir         <span style="color:#75715e"># Create directory</span>
+</span></span><span style="display:flex;"><span>$ touch         <span style="color:#75715e"># Create file</span>
+</span></span><span style="display:flex;"><span>$ rm            <span style="color:#75715e"># Remove file/directory</span>
+</span></span><span style="display:flex;"><span>$ clear         <span style="color:#75715e"># Clear screen</span>
+</span></span><span style="display:flex;"><span>$ exit          <span style="color:#75715e"># Exit PyOS</span>
+</span></span></code></pre></div><h2 id="-features-demo">🎨 Features Demo</h2>
+<pre tabindex="0"><code>╔══════════════════════════════════════╗
+║           Welcome to PyOS            ║
+║      A Python-based CLI OS           ║
+╚══════════════════════════════════════╝
+
+[kushagra@pyos ~]$ ls
+Documents/  Downloads/  Projects/
+
+[kushagra@pyos ~]$ cd Projects
+
+[kushagra@pyos ~/Projects]$ _
+</code></pre><h2 id="-links">🔗 Links</h2>
+<ul>
+<li><a href="https://github.com/kushagra8881">GitHub Repository</a></li>
+</ul>
+</p>
+        </div>
+        <div class="portfolio-grid">
+            
+            <div class="portfolio-item">
+                <div class="portfolio-image">👁️ Computer Vision</div>
+                <div class="portfolio-content">
+                    <h3>DermaPixie</h3>
+                    <p>Skin lesion classifier with 98.5% accuracy. Winner at TechMinds Hackathon.</p>
+                    <div style="margin-top: 1rem;">
+                        
+                        <span style="background: rgba(0,212,255,0.2); padding: 4px 8px; border-radius: 15px; font-size: 0.8rem;">PyTorch</span>
+                        
+                        <span style="background: rgba(0,212,255,0.2); padding: 4px 8px; border-radius: 15px; font-size: 0.8rem;">Healthcare</span>
+                        
+                        <span style="background: rgba(0,212,255,0.2); padding: 4px 8px; border-radius: 15px; font-size: 0.8rem;">CV</span>
+                        
+                    </div>
+                    
+                    <div style="margin-top: 1rem;">
+                        <a href="https://devfolio.co/projects/dermapixie-14e3" class="btn btn-secondary">View Details</a>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div class="portfolio-item">
+                <div class="portfolio-image">🎙️ ASR Model</div>
+                <div class="portfolio-content">
+                    <h3>SmolWhisper</h3>
+                    <p>Lightweight multilingual ASR model (30M params) trained on 250&#43; hours of speech.</p>
+                    <div style="margin-top: 1rem;">
+                        
+                        <span style="background: rgba(0,212,255,0.2); padding: 4px 8px; border-radius: 15px; font-size: 0.8rem;">NLP</span>
+                        
+                        <span style="background: rgba(0,212,255,0.2); padding: 4px 8px; border-radius: 15px; font-size: 0.8rem;">Transformers</span>
+                        
+                        <span style="background: rgba(0,212,255,0.2); padding: 4px 8px; border-radius: 15px; font-size: 0.8rem;">Optimized</span>
+                        
+                    </div>
+                    
+                    <div style="margin-top: 1rem;">
+                        <a href="https://github.com/kushagra8881/SmolWhisper" class="btn btn-secondary">View Details</a>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div class="portfolio-item">
+                <div class="portfolio-image">⚙️ MLOps Pipeline</div>
+                <div class="portfolio-content">
+                    <h3>Loan Prediction MLOps</h3>
+                    <p>End-to-end MLOps pipeline with automated retraining, validation, and Docker deployment.</p>
+                    <div style="margin-top: 1rem;">
+                        
+                        <span style="background: rgba(0,212,255,0.2); padding: 4px 8px; border-radius: 15px; font-size: 0.8rem;">MLOps</span>
+                        
+                        <span style="background: rgba(0,212,255,0.2); padding: 4px 8px; border-radius: 15px; font-size: 0.8rem;">Docker</span>
+                        
+                        <span style="background: rgba(0,212,255,0.2); padding: 4px 8px; border-radius: 15px; font-size: 0.8rem;">AWS</span>
+                        
+                    </div>
+                    
+                    <div style="margin-top: 1rem;">
+                        <a href="https://github.com/kushagra8881/cicd_test_jenkin" class="btn btn-secondary">View Details</a>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div class="portfolio-item">
+                <div class="portfolio-image">💻 CLI Application</div>
+                <div class="portfolio-content">
+                    <h3>PyOS</h3>
+                    <p>A modular command-line operating system simulator with secure authentication.</p>
+                    <div style="margin-top: 1rem;">
+                        
+                        <span style="background: rgba(0,212,255,0.2); padding: 4px 8px; border-radius: 15px; font-size: 0.8rem;">Python</span>
+                        
+                        <span style="background: rgba(0,212,255,0.2); padding: 4px 8px; border-radius: 15px; font-size: 0.8rem;">Systems</span>
+                        
+                        <span style="background: rgba(0,212,255,0.2); padding: 4px 8px; border-radius: 15px; font-size: 0.8rem;">CLI</span>
+                        
+                    </div>
+                    
+                    <div style="margin-top: 1rem;">
+                        <a href="https://github.com/kushagra8881/pyos" class="btn btn-secondary">View Details</a>
+                    </div>
+                    
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>
+
+    </main>
+    <footer style="background: rgba(0, 0, 0, 0.3); padding: 2rem 0; margin-top: 4rem; text-align: center; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+    <div class="container">
+        <p style="color: #888; margin: 0;">
+            Copyright © 2026 • Powered by <a href="https://github.com/m03315/nomad-tech" target="_blank" style="color: #00d4ff; text-decoration: none;">nomad-tech</a>(<a href="https://gohugo.io" target="_blank" style="color: #00d4ff; text-decoration: none;">Hugo</a>) • 
+            Made by <a href="https://github.com/m03315" target="_blank" style="color: #9d50bb; text-decoration: none;">Kushagra Parashar</a>
+        </p>
+    </div>
+</footer>
+</body>
+</html>
